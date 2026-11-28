@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 8 124 124">
+<defs>
+<linearGradient id="a-brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecd29a"/><stop offset=".55" stop-color="#b8904f"/><stop offset="1" stop-color="#8d6a31"/></linearGradient>
+<linearGradient id="a-cover" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b58"/><stop offset="1" stop-color="#173a31"/></linearGradient>
+<radialGradient id="a-glass" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset=".6" stop-color="#f6efe0" stop-opacity=".25"/><stop offset="1" stop-color="#f6efe0" stop-opacity=".12"/></radialGradient>
+</defs>
+<path class="" d="M6 46 Q35 33 64 47 Q93 33 122 46 L122 101 Q93 88 64 102 Q35 88 6 101 Z" fill="url(#a-cover)"/>
+<path class="" d="M12 42 Q38 30 64 44 L64 94 Q38 82 12 92 Z" fill="#fbf7ec"/>
+<path class="" d="M116 42 Q90 30 64 44 L64 94 Q90 82 116 92 Z" fill="#f1e7cf"/>
+<path class="" pathLength="1" d="M12 42 Q38 30 64 44 Q90 30 116 42 L116 92 Q90 82 64 94 Q38 82 12 92 Z" fill="none" stroke="#2a2118" stroke-width="2.2" stroke-linejoin="round"/>
+<path class="" pathLength="1" d="M64 44 L64 94" stroke="#2a2118" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<g class="" fill="none" stroke="#c9b88f" stroke-width="2.6" stroke-linecap="round">
+<path d="M21 56 Q37 50 55 59"/><path d="M21 66 Q37 60 55 69"/><path d="M21 76 Q37 70 55 79"/>
+<path d="M73 59 Q90 50 107 56"/><path d="M73 69 Q90 60 107 66"/>
+</g>
+<path class=" sl-ribbon" d="M26 33 L26 64 L33 57 L40 64 L40 36 Z" fill="#7b2d2f"/>
+<circle class="" pathLength="1" cx="80" cy="67" r="25" fill="none" stroke="url(#a-brass)" stroke-width="6.5"/>
+<circle class="" cx="80" cy="67" r="22" fill="url(#a-glass)"/>
+<g class="" fill="none" stroke="#1f4b3f" stroke-width="4.2" stroke-linecap="round"><path d="M65 62 H92"/><path d="M65 72 H87"/></g>
+<path class="" pathLength="1" d="M98.5 85 L117 104" stroke="url(#a-brass)" stroke-width="9.5" stroke-linecap="round" fill="none"/>
+<path class="" d="M66 58 A17 17 0 0 1 77 50" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none" opacity=".9"/>
+</svg>
