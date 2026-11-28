@@ -6,6 +6,22 @@ secondaryBackgroundColor = "#efe5cf"
 textColor = "#2a2118"
 font = "serif"
 
+[theme.light]
+base = "light"
+primaryColor = "#1f4b3f"
+backgroundColor = "#f6efe0"
+secondaryBackgroundColor = "#efe5cf"
+textColor = "#2a2118"
+font = "serif"
+
+[theme.dark]
+base = "light"
+primaryColor = "#1f4b3f"
+backgroundColor = "#f6efe0"
+secondaryBackgroundColor = "#efe5cf"
+textColor = "#2a2118"
+font = "serif"
+
 [client]
 toolbarMode = "minimal"
 

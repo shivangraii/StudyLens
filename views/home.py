@@ -33,7 +33,7 @@ with st.container(key="hero"):
         with c1:
             cta("views/reading_room.py", "Enter the Reading Room", "cta_primary")
         with c2:
-            cta("views/how_it_works.py", "How it works", "cta_secondary")
+            cta("views/about.py", "About StudyLens", "cta_secondary")
         md('<div class="sl-trust"><span>Hybrid search</span><span>Re-ranked</span><span>Citation-checked</span><span>Hindi · English</span></div>')
     with right:
         md(G.bookshelf_svg())

@@ -2,7 +2,7 @@
 
 Ask questions across **YouTube lectures, PDFs, slides, audio and web pages** and get answers with
 **verifiable citations**: page numbers for documents, clickable timestamps for videos.
-A multi-page Streamlit website with a library theme: animated intro, landing page, Reading Room, How it works, About.
+A multi-page Streamlit website with a library theme: animated intro, landing page, Reading Room, About.
 
 Built by [Shivang Rai](https://www.linkedin.com/in/shivangraii) - [GitHub](https://github.com/shivangraii)
 
@@ -47,7 +47,7 @@ No-download smoke test: `EMBED_MODEL=hashing ENABLE_RERANKER=0 python -m pytest 
 | Path | Role |
 |---|---|
 | `app.py` | Streamlit entry: theme, intro splash, top navigation |
-| `views/` | Pages: `home`, `reading_room` (shelves, ingest, chat, studio), `how_it_works`, `about` |
+| `views/` | Pages: `home`, `reading_room` (shelves, ingest, chat, studio), `about` |
 | `ui/` | `theme.py` (library CSS + animations), `graphics.py` (SVGs), `components.py`, `state.py` |
 | `studylens/engine.py` | Orchestrator: `add_*`, `retrieve`, `ask`, `summarize/quiz/flashcards` |
 | `studylens/config.py` | All settings via env vars |

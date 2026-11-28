@@ -29,7 +29,6 @@ if not st.session_state.get("_intro_seen"):  # animated logo intro, once per vis
 pages = [
     st.Page("views/home.py", title="Home", icon=":material/home:", default=True),
     st.Page("views/reading_room.py", title="Reading Room", icon=":material/menu_book:", url_path="reading-room"),
-    st.Page("views/how_it_works.py", title="How it works", icon=":material/account_tree:", url_path="how-it-works"),
     st.Page("views/about.py", title="About", icon=":material/person:", url_path="about"),
 ]
 try:

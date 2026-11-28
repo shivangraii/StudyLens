@@ -347,6 +347,31 @@ CSS_ROOM = r"""
 .sl-footer .small{margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(217,184,119,.3);font:.8rem var(--type);letter-spacing:.06em;color:#a89874;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
 .sl-footer .sl-social{justify-content:flex-end}
 @media (max-width:800px){.sl-footer .sl-social{justify-content:flex-start}}
+
+/* ---- force the light library palette even when the browser/OS prefers dark ---- */
+:root,html,body,.stApp{color-scheme:light!important}
+[data-testid="stHeader"] [data-testid="stTopNavLink"],[data-testid="stHeader"] nav a,[data-testid="stHeader"] nav a *,[data-testid="stHeader"] nav button,[data-testid="stHeader"] nav button *{color:#3d2f22!important}
+[data-testid="stHeader"] nav a[aria-current="page"],[data-testid="stHeader"] nav a[aria-current="page"] *,[data-testid="stHeader"] nav a[aria-current="page"] span,[data-testid="stHeader"] [aria-current="page"],[data-testid="stHeader"] [aria-current="page"] *{color:#f6efe0!important;fill:#f6efe0!important}
+[data-testid="stHeader"] [data-testid="stToolbar"] *,[data-testid="stHeader"] [data-testid="stMainMenu"] *{color:#3d2f22!important}
+.stApp .stButton>button,.stApp .stDownloadButton>button,.stApp .stFormSubmitButton>button,.stApp [data-testid="stPopover"]>button,.stApp [data-testid="stBaseButton-secondary"],.stApp [data-testid="stBaseButton-secondaryFormSubmit"],.stApp [data-testid="stFileUploaderDropzone"] button{background:#fbf6ea!important;color:#1f4b3f!important;border:1.5px solid #1f4b3f!important}
+.stApp .stButton>button *,.stApp [data-testid="stPopover"]>button *,.stApp [data-testid="stFileUploaderDropzone"] button *{color:#1f4b3f!important;fill:#1f4b3f!important}
+.stApp .stButton>button:hover,.stApp [data-testid="stPopover"]>button:hover,.stApp [data-testid="stFileUploaderDropzone"] button:hover{background:#fff!important}
+.stApp [data-testid="stBaseButton-primary"],.stApp [data-testid="stBaseButton-primaryFormSubmit"],.stApp .stButton>button[kind="primary"]{background:#1f4b3f!important;color:#f6efe0!important;border-color:#12302a!important}
+.stApp .stButton>button[kind="primary"] *,.stApp .stButton>button[kind="primary"] p,.stApp .stFormSubmitButton>button[kind="primary"] *,.stApp [data-testid="stBaseButton-primary"] *,.stApp [data-testid="stBaseButton-primaryFormSubmit"] *{color:#f6efe0!important}
+.stApp button:disabled{opacity:.55!important;cursor:not-allowed}
+.stApp [data-testid="stFileUploaderDropzone"],.stApp [data-testid="stFileUploaderDropzone"] *:not(button):not(button *){color:#5a4a3a!important}
+.stApp [data-testid="stChatInput"],.stApp [data-testid="stChatInput"]>div,.stApp [data-testid="stChatInput"] [data-baseweb],.stApp [data-testid="stChatInput"] textarea{background:#fbf6ea!important;color:#2a2118!important;-webkit-text-fill-color:#2a2118!important;caret-color:#1f4b3f}
+.stApp [data-testid="stChatInput"] textarea::placeholder{color:#8a7a68!important;-webkit-text-fill-color:#8a7a68!important}
+.stApp [data-testid="stChatInput"] button{background:#1f4b3f!important}
+.stApp [data-testid="stChatInput"] button svg{fill:#f6efe0!important;color:#f6efe0!important}
+.stApp input,.stApp textarea,.stApp [data-baseweb="select"] *{color:#2a2118!important;-webkit-text-fill-color:#2a2118!important}
+.stApp input::placeholder,.stApp textarea::placeholder{color:#8a7a68!important;-webkit-text-fill-color:#8a7a68!important}
+[data-baseweb="popover"] *,[data-baseweb="menu"] *,[data-testid="stPopoverBody"],[data-testid="stPopoverBody"] *{color:#2a2118}
+[data-baseweb="popover"] [role="listbox"],[data-baseweb="menu"],[data-testid="stPopoverBody"]{background:#fbf6ea!important}
+.stApp [data-testid="stExpander"] summary,.stApp [data-testid="stExpander"] summary *{color:#1f4b3f!important}
+.stApp [data-baseweb="tab"]{color:#3d2f22!important}
+.stApp [data-baseweb="tab"][aria-selected="true"]{color:#1f4b3f!important}
+.stApp [data-testid="stSegmentedControl"] button{color:#1f4b3f!important}
 """
 
 
